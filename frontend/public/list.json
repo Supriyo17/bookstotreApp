@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Story Book",
+    "title": "loremjgndjgdjkgjdknjkdgn",
+    "price": 40,
+    "category": "Free",
+    "image": "https://img.freepik.com/free-vector/books-stack-realistic_1284-4735.jpg?w=360"
+  },
+  {
+    "id": 2,
+    "name": "Adventure Tales",
+    "title": "Explore unknown worlds and thrilling quests.",
+    "price": 199,
+    "category": "Fiction",
+    "image": "https://img.freepik.com/free-photo/old-books-wooden-table_1150-10636.jpg?w=360"
+  },
+  {
+    "id": 3,
+    "name": "Math Made Easy",
+    "title": "Understand algebra, calculus and geometry with ease.",
+    "price": 99,
+    "category": "Free",
+    "image": "https://img.freepik.com/free-vector/education-concept-book-pencil-ruler-lamp_107791-15283.jpg?w=360"
+  },
+  {
+    "id": 4,
+    "name": "Science World",
+    "title": "Discover the wonders of physics, biology and chemistry.",
+    "price": 149,
+    "category": "Education",
+    "image": "https://img.freepik.com/free-vector/open-book-science-icons_1308-82313.jpg?w=360"
+  },
+  {
+    "id": 5,
+    "name": "History's Mysteries",
+    "title": "Dive into the secrets of ancient civilizations.",
+    "price": 120,
+    "category": "Free",
+    "image": "https://img.freepik.com/free-vector/open-book-with-history-symbols_1308-25679.jpg?w=360"
+  },
+  {
+    "id": 6,
+    "name": "Coding for Beginners",
+    "title": "Learn HTML, CSS, and JavaScript from scratch.",
+    "price": 0,
+    "category": "Free",
+    "image": "https://img.freepik.com/free-vector/software-development-programming-languages-coding_73903-168.jpg?w=360"
+  },
+  {
+    "id": 7,
+    "name": "Poetry Paradise",
+    "title": "A collection of heart-touching poems.",
+    "price": 89,
+    "category": "Literature",
+    "image": "https://img.freepik.com/free-photo/book-with-flowers_23-2147696704.jpg?w=360"
+  },
+  {
+    "id": 8,
+    "name": "The Art Book",
+    "title": "Explore painting, sketching and digital art.",
+    "price": 180,
+    "category": "Free",
+    "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-art-supplies_23-2149335089.jpg?w=360"
+  },
+  {
+    "id": 9,
+    "name": "Mindfulness Guide",
+    "title": "Practice meditation and improve mental well-being.",
+    "price": 75,
+    "category": "Self-Help",
+    "image": "https://img.freepik.com/free-vector/self-care-concept-illustration_114360-4796.jpg?w=360"
+  },
+  {
+    "id": 10,
+    "name": "Space Explorers",
+    "title": "A journey through planets, stars and galaxies.",
+    "price": 200,
+    "category": "Free",
+    "image": "https://img.freepik.com/free-vector/flat-astronomy-background_23-2149045126.jpg?w=360"
+  }
+]
